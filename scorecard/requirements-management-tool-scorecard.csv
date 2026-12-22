@@ -1,0 +1,11 @@
+What to rate,Points,Tool A (0 to 5),Tool B (0 to 5),Tool C (0 to 5),Ask them to show you,What you saw
+Links that survive change,15,,,,Change 1 requirement. Everything that depends on it should be flagged without anyone pressing a button.,
+Fits where your team works,15,,,,"Where will people open it each morning? If it's a second system, who keeps the two in step?",
+Live trace matrix,10,,,,"Open the matrix, delete a test, and see the gap appear.",
+Baselines and compare,10,,,,"Open a baseline from last month and compare it with today. What changed, and who approved it?",
+Reviews and sign-off,10,,,,"Send 1 requirement for review, then find who signed it and when.",
+Test coverage,10,,,,"List every requirement that has no test, or a failing one.",
+Import and export,10,,,,"Take a whole project out, links included, then open the file.",
+Cost in year 2,10,,,,"Get a written price for year 2 with licenses, add-ons, hosting and support.",
+Setup you can change yourself,5,,,,Add a field and change a workflow step without paying for help.,
+AI a person approves,5,,,,Have the AI draft a requirement. It should wait for a person before it counts.,
