@@ -1,0 +1,7 @@
+Requirement ID,Requirement,Source,Priority,Design item,Test case,Test result,Test date,Version tested,Status,Owner,Last changed
+FR-01,A customer can book any open time slot,BR-01,Must,D-03,TC-01,Passed,2027-01-18,1.2.0,Verified,Maya,2027-01-11
+FR-02,The system rejects a slot that is already taken,BR-01,Must,D-03,TC-02,Failed,2027-01-18,1.2.0,Built,Maya,2027-01-11
+FR-03,The customer gets a reminder 24 hours before the appointment,BR-02,Should,D-05,,Not run,,,Approved,Leo,2027-01-13
+FR-04,A customer can cancel up to 2 hours before the appointment,BR-02,Must,D-04,TC-04,Passed,2027-01-19,1.2.0,Verified,Leo,2027-01-12
+NFR-01,The booking page loads in 2 seconds or less for 95% of visits,BR-01,Should,D-01,TC-05,Passed,2027-01-19,1.2.0,Verified,Maya,2027-01-11
+NFR-02,A customer can complete a booking with only a keyboard,BR-03,Must,D-01,TC-06,Not run,,,Built,Leo,2027-01-14
