@@ -1,0 +1,33 @@
+name: Correct a fact or score
+description: Tell us what is wrong or out of date
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page and which tool?
+      placeholder: README.md, Polarion
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What does it say now, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to a public source
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Do you work for the vendor?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
